@@ -5,6 +5,7 @@ packages:
   - .
 
 overrides:
+  domutils: ^4.1.2
   yaml: ^2.8.3
   esbuild: 0.28.1
   # Keep @emnapi/core and @emnapi/runtime on the same stable major. pnpm's
