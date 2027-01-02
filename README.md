@@ -1,5 +1,9 @@
 # Nix Flake Templates
 
+> [!IMPORTANT]
+> Now that agents can generate flake.nix, so you probably don't need any of the
+> templates in this repository. It is still maintained for internal use.
+
 [![Ask DeepWiki](https://deepwiki.com/badge.svg)](https://deepwiki.com/akirak/flake-templates)
 
 This is a collection of [Nix flake](https://nixos.wiki/wiki/Flakes) templates I
